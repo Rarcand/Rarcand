@@ -2,11 +2,10 @@
   <tr>
     <td width="75%" valign="middle">
       <h2>Hey — I'm Ray 👋</h2>
-      <b>Incoming Hardware/Software Intern (BIOS Team) at AMD</b><br>
-      Former Software Engineer Intern at Toyota · Parallel Computing & Low-Level Systems
+      <b>Student at UT Austin majoring in Math and Data Science</b><br>
+      Previously Software Engineer Intern at AMD and Toyota · Parallel Computing & Low-Level Systems
       <br><br>
-      I build high-performance software across GPUs, firmware, and cloud systems — from CUDA/ROCm kernels to optimized inference servers and low-level BIOS tooling.  
-      I focus on software performance on silicon.
+      I build high-performance software across GPUs, firmware, and cloud systems. I'm passionate about the research field related to GPU optimization and architecture.
     </td>
     <td width="25%" valign="middle" align="center">
       <img src="https://cdn.simpleicons.org/amd/FFFFFF" height="100" alt="AMD Logo"/>
